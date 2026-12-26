@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minghao Tang</title>
+  <meta name="description" content="Minghao Tang, PhD student in Social Science at HKUST. Research on social stratification, education, meritocracy, and social attitudes in China.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css?v=17">
+  <script>
+    const fontChoice = new URLSearchParams(location.search).get("font");
+    if (fontChoice === "original" || fontChoice === "yu") {
+      document.documentElement.dataset.font = fontChoice;
+    }
+    try {
+      if (localStorage.getItem("portfolio-theme") === "dark") document.documentElement.dataset.theme = "dark";
+    } catch {}
+  </script>
+  <script src="content.js?v=baec27a203" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap header-inner">
+      <a href="#about" class="brand">
+        <span id="brand-name"></span><span class="name-zh" lang="zh-CN"></span>
+        <span class="sr-only"> homepage</span>
+      </a>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#media">Media</a>
+        <a href="#cv" data-cv>CV</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-button theme-button" type="button" aria-label="Change color theme"></button>
+        <button class="icon-button menu-button" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu"></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="main" tabindex="-1">
+    <noscript>Enable JavaScript to read this academic portfolio.</noscript>
+  </main>
+  <footer class="wrap footer"></footer>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+</body>
+</html>
