@@ -1,6 +1,7 @@
 "use strict";
 
 const site = window.portfolio;
+const homeTitle = document.title;
 const main = document.querySelector("#main");
 const modal = document.querySelector("#modal");
 const nav = document.querySelector("#nav");
@@ -236,7 +237,7 @@ function render(focus = true) {
     if (a.hash === "#" + route) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   }
-  document.title = route === "about" ? site.name : main.querySelector("h1").textContent + " · " + site.name;
+  document.title = route === "about" ? homeTitle : main.querySelector("h1").textContent + " · " + site.name;
   if (focus) {
     window.scrollTo(0, 0);
     main.focus({preventScroll: true});

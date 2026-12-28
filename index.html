@@ -3,11 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Minghao Tang</title>
-  <meta name="description" content="Minghao Tang, PhD student in Social Science at HKUST. Research on social stratification, education, meritocracy, and social attitudes in China.">
+  <title>Minghao Tang (唐明昊)</title>
+  <meta name="description" content="Minghao Tang (唐明昊) is a PhD student in sociology at HKUST studying social stratification, education, and social attitudes in China.">
+  <link rel="canonical" href="https://minghaotang.me/">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:,">
   <link rel="stylesheet" href="styles.css?v=17">
+  <noscript><style>#nav, .header-tools { display: none; }</style></noscript>
   <script>
     const fontChoice = new URLSearchParams(location.search).get("font");
     if (fontChoice === "original" || fontChoice === "yu") {
@@ -18,14 +20,14 @@
     } catch {}
   </script>
   <script src="content.js?v=baec27a203" defer></script>
-  <script src="site.js" defer></script>
+  <script src="site.js?v=20261228" defer></script>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
   <header class="masthead">
     <div class="wrap header-inner">
       <a href="#about" class="brand">
-        <span id="brand-name"></span><span class="name-zh" lang="zh-CN"></span>
+        <span id="brand-name">Minghao Tang</span><span class="name-zh" lang="zh-CN">（唐明昊）</span>
         <span class="sr-only"> homepage</span>
       </a>
       <nav id="nav" aria-label="Main navigation">
@@ -41,7 +43,19 @@
     </div>
   </header>
   <main class="wrap" id="main" tabindex="-1">
-    <noscript>Enable JavaScript to read this academic portfolio.</noscript>
+    <section class="hero" aria-labelledby="name">
+      <div class="bio">
+        <h1 id="name">Minghao Tang</h1>
+        <p>Hi, welcome to my homepage! I’m Minghao Tang (唐明昊), a PhD student majoring in sociology at <a href="https://sosc.hkust.edu.hk/" target="_blank" rel="noopener noreferrer">the Social Science Division</a>, The Hong Kong University of Science and Technology (HKUST). I study social stratification, education, and social attitudes in China. My research has been published in <em>Social Forces</em>, <em>Sociology of Education</em>, <em>Social Science Research</em>, and other journals. Please feel free to email me at <a href="mailto:mtangaw@connect.ust.hk">mtangaw@connect.ust.hk</a> or <a href="mailto:mt5390@nyu.edu">mt5390@nyu.edu</a>.</p>
+        <div class="contact">
+          <a href="mailto:mtangaw@connect.ust.hk">Email</a>
+          <a href="https://orcid.org/0009-0004-2702-9791" rel="me">ORCID</a>
+          <a href="https://scholar.google.com/citations?user=N47TvxYAAAAJ&amp;hl=en&amp;inst=1381320739207392350" rel="me">Google Scholar</a>
+          <a href="assets/cv.pdf?v=baec27a203" data-cv>CV</a>
+        </div>
+      </div>
+      <img class="portrait" src="assets/me.jpg" alt="Portrait of Minghao Tang" fetchpriority="high">
+    </section>
   </main>
   <footer class="wrap footer"></footer>
   <dialog id="modal" aria-labelledby="modal-title"></dialog>
