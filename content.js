@@ -11,7 +11,7 @@ window.portfolio = {
 
   // Each entry is a paragraph. Use *italics* for journals and the placeholders for links.
   introduction: [
-    "Hi, welcome to my homepage! I’m Minghao Tang (唐明昊), a PhD student majoring in sociology at {division}, The Hong Kong University of Science and Technology (HKUST). I study social stratification, education, and social attitudes in China. My research has been published in *Social Forces*, *Sociology of Education*, *Social Science Research*, and other journals. Please feel free to email me at {email} or {nyuEmail}."
+    "Hi, welcome to my homepage! I’m Minghao Tang (唐明昊), a PhD student majoring in sociology at {division}, The Hong Kong University of Science and Technology (HKUST). My research interests lie in social stratification, education, and social attitudes. My research has been published in *Social Forces*, *Sociology of Education*, *Social Science Research*, and other journals. Please feel free to email me at {email} or {nyuEmail}."
   ],
   scholar: "https://scholar.google.com/citations?user=N47TvxYAAAAJ&hl=en&inst=1381320739207392350",
   github: "",
